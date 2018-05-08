@@ -3,4 +3,4 @@ Welcome to the study wiki!
 [[위키]]
 
 
-![](https://drive.google.com/open?id=1PCLzlhtov0TyRQVJMnpPOGeo5yT1d1Ci)
+![](https://postfiles.pstatic.net/MjAxNzEwMDNfNTQg/MDAxNTA2OTU3OTg1MjEy.SvrEzvYfJv8OhpoFZf3OOhm2yVBBee5h6CJvU4IFaJog.w9Whavi470NZjqxIwEz_5yY4kLdlv_5sWVdnJi2H_Hgg.JPEG.mylees23/01.JPG?type=w3)
